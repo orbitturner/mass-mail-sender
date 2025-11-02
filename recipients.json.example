@@ -1,0 +1,9 @@
+[
+  {
+    "email": "something@domain.com",
+    "name": "Name of the recipient",
+    "company": "Company of the recipient",
+    "position": "Position of the recipient",
+    "customField": "Custom field of the recipient"
+  }
+]

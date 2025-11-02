@@ -1,0 +1,19 @@
+# Configuration files with sensitive data
+config.json
+
+# Deno cache
+.deno/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Recipients file
+recipients.json

@@ -1,0 +1,14 @@
+{
+  "from": "Your Name <[email protected]>",
+  "subject": "Merci pour votre intérêt - {{name}}",
+  "_comment": "Choose ONE of the following: resendApiKey OR smtp",
+  "resendApiKey": "re_your_resend_api_key_here",
+  "smtp": {
+    "host": "smtp.example.com",
+    "port": 587,
+    "secure": false,
+    "user": "your_smtp_username",
+    "password": "your_smtp_password"
+  }
+}
+
